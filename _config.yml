@@ -210,6 +210,11 @@ exclude:
   - docs
   - tools
   - README.md
+  - .dockerignore
+  - .gitignore
+  - .gitmodules
+  - Dockerfile
+  - compose.yaml
   - LICENSE
   - purgecss.js
   - "*.config.js"

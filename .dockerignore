@@ -1,0 +1,6 @@
+.gem
+.git
+.jekyll-cache
+.jekyll-metadata
+_site
+vendor
